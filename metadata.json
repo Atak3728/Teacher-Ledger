@@ -1,0 +1,5 @@
+{
+  "name": "Teacher Ledger",
+  "description": "A web application for teachers to track student payments, advances, and calculate net balance. It includes modules for managing courses, student enrollment, payment recording, advance tracking, and simplified attendance.",
+  "requestFramePermissions": []
+}
